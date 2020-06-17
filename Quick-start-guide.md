@@ -1,4 +1,4 @@
-# Quick start guide
+# Installation
 
 1. Download the latest release from [here](https://github.com/WoodyLetsCode/WLED-GUI/releases).
 
