@@ -39,6 +39,26 @@ To build the app, execute the following command:
 npm run "build linux"
 ```
 
+## Build for Linux (deb)
+To build the app, execute the following command:
+```
+npm run "build linux deb"
+```
+If you get errors, you may have to install binutils:
+```
+sudo apt install binutils
+```
+
+## Build for Linux (rpm)
+To build the app, execute the following command:
+```
+npm run "build linux rpm"
+```
+If you get errors, you may have to install rpm:
+```
+sudo apt install rpm
+```
+
 ## Build for MacOS
 To build the app, execute the following command:
 ```
