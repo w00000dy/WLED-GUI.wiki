@@ -10,3 +10,5 @@ Here is a table for comparison:
 | WLED-0.x.x-Windows.msi | Installer with limited assistance. | ❌ |
 | WLED-0.x.x-Windows-onclick.msi | MSI one-click installer. | ❌ |
 | WLED-0.x.x-macOS.exe | Standard installer for macOS. | ✅ |
+| WLED-0.5.0-Linux.deb | .deb-Package for Linux. | ✅ |
+| WLED-0.5.0-Linux.rpm | .rpm-Package for Linux.. | ✅ |
