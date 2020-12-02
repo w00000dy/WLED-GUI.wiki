@@ -33,7 +33,25 @@ To build the app, execute the following command:
 npm run "build windows"
 ```
 
-## Build for Linux
+## Build for Windows (one-click)
+To build the app, execute the following command:
+```
+npm run "build windows oneclick"
+```
+
+## Build for Windows (msi)
+To build the app, execute the following command:
+```
+npm run "build windows msi"
+```
+
+## Build for Windows (msi one-click)
+To build the app, execute the following command:
+```
+npm run "build windows msi oneclick"
+```
+
+## Build for Linux (AppImage)
 To build the app, execute the following command:
 ```
 npm run "build linux"
@@ -57,6 +75,18 @@ npm run "build linux rpm"
 If you get errors, you may have to install rpm:
 ```
 sudo apt install rpm
+```
+
+## Build for Linux (snap)
+To build the app, execute the following command:
+```
+npm run "build linux snap"
+```
+
+## Build for Linux (freebsd)
+To build the app, execute the following command:
+```
+npm run "build linux freebsd"
 ```
 
 ## Build for MacOS
