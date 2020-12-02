@@ -1,16 +1,5 @@
 # Installation
-## Windows
-1. Download the latest release from [here](https://github.com/WoodyLetsCode/WLED-GUI/releases).
 
-2. Unzip the file
-
-3. Start the `WLED.exe`
-
-## Linux
-1. Download the latest release from [here](https://github.com/WoodyLetsCode/WLED-GUI/releases).
-
-2. Unzip the file
-
-3. Make WLED executable (`chmod +x ./WLED`)
-
-3. Start the WLED (`./WLED`)
+1. See [What file should I use?](https://github.com/WoodyLetsCode/WLED-GUI/wiki/What-file-should-I-use%3F)
+2. Download a suitable file from [here](https://github.com/WoodyLetsCode/WLED-GUI/releases/latest).
+3. Start the program.
