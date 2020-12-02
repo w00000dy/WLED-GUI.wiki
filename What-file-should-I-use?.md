@@ -10,5 +10,8 @@ Here is a table for comparison:
 | WLED-0.x.x-Windows.msi | Installer with limited assistance. | Windows | ❌ |
 | WLED-0.x.x-Windows-onclick.msi | MSI one-click installer. | Windows | ❌ |
 | WLED-0.x.x-macOS.exe | Standard installer for macOS. | macOS | ✅ |
-| WLED-0.5.0-Linux.deb | .deb-Package for Linux. | Linux | ✅ |
-| WLED-0.5.0-Linux.rpm | .rpm-Package for Linux. | Linux | ✅ |
+| WLED-0.x.x-Linux.deb | .deb-Package for Linux. | Linux | ✅ |
+| WLED-0.x.x-Linux.rpm | .rpm-Package for Linux. | Linux | ✅ |
+| WLED-0.x.x-Linux.AppImage | .AppImage-Package for Linux. [AppImageLauncher](https://github.com/TheAssassin/AppImageLauncher) is the recommended way to integrate AppImages. | Linux | ✅ |
+| WLED-0.x.x-Linux.freebsd | .freebsd-Package for Linux. | Linux | ✅ |
+| WLED-0.x.x-Linux.snap | .snap-Package for Linux. | Linux | ✅ |
