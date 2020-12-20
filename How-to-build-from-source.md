@@ -10,7 +10,7 @@ npm -v
 Also you need to install [GIT](https://git-scm.com/downloads).
 
 ## Clone repository
-To clone the repository, execute the following command in your terminal:
+To clone the repository, execute the following command in your terminal inside the _WLED-GUI_ folder:
 ```
 git clone https://github.com/WoodyLetsCode/WLED-GUI.git
 ```
