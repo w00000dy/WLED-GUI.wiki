@@ -15,6 +15,7 @@ To clone the repository, execute the following command in your terminal inside t
 ```
 git clone https://github.com/WoodyLetsCode/WLED-GUI.git
 ```
+This version is the developer version of WLED-GUI. This version may include bugs or enabled debugging tools.
 ### Release version:
 ```
 git clone https://github.com/WoodyLetsCode/WLED-GUI.git --branch v0.6.0
