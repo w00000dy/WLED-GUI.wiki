@@ -11,11 +11,11 @@ Also you need to install [GIT](https://git-scm.com/downloads).
 
 ## Clone repository
 To clone the repository, execute the following command in your terminal inside the _WLED-GUI_ folder:
-### Development version:
+### Latest version:
 ```
 git clone https://github.com/WoodyLetsCode/WLED-GUI.git
 ```
-This version is the developer version of WLED-GUI. This version may include bugs or enabled debugging tools.
+This version is the latest version of WLED-GUI.
 ### Release version:
 ```
 git clone https://github.com/WoodyLetsCode/WLED-GUI.git --branch v0.6.0
